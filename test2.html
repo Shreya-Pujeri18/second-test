@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="test2.css">
+</head>
+<body>
+    <div class="container" id="login-page">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="username" required/>
+        <input type="password" id="password" placeholder="password">
+        <button onclick="login()">Login</button>
+        <p id=login-error class="error"></p>
+    </div>
+
+    <div class="container hidden" id="quiz page">
+        <h2>ouiz</h2>
+        <div class="question-container">
+            <p id=question></p>
+            <div id="answers"></div>
+        </div>
+        <button onclick="nextQuestion()">Next</button>
+    </div>
+
+    <div class="container hidden" id="result-page">
+        <h2>Ouiz Completed</h2>
+        <p>Your score:<span id="score"><span></p>
+    </div>
+    <script src="test2.js"></script>
+
+
+</body>
+</html>
